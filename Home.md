@@ -6,9 +6,7 @@ This app is intended to help with storing location based information for rolepla
                 
 Once you've created an account, open the drop down to create a new map. Using the "Edit Map" button, you can give the map a name, a URL that links to the map image (make sure the URL ends with the image extension e.g. jpg, png, gif), and a general map description.  You can also share the map with others from here.
 
-## Points of Interest
-
-To add a point of interest to the map, click on the "Add PoIs" button to go into add mode.  Click anywhere on the map to add a point of interest.  You can then click on the new PoI to edit it's information.
+## [Points of Interest](https://github.com/mcguinnessdr/DnDMap/wiki/Points-of-Interest)
 
 ## Measure tool
 
