@@ -8,7 +8,7 @@ Clicking on a point of interest will bring up a dialog where you can edit the in
 
 ### Description
 
-Here there are spaces for a general description, which is viewable and editable by anyone you have shared the map with, and private notes, which can only be seen by you.  Everyone has there own version of the private notes.  These text areas support ![markdown](http://commonmark.org/help/), which means to can embed links and images in your descriptions, among other things. 
+Here there are spaces for a general description, which is viewable and editable by anyone you have shared the map with, and private notes, which can only be seen by you.  Everyone has there own version of the private notes.  These text areas support [markdown](http://commonmark.org/help/), which means to can embed links and images in your descriptions, among other things. 
 
 ### Settings
 
