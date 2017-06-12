@@ -1,6 +1,6 @@
 # Welcome to the DnDMap wiki!
   
-This app is intended to help with storing location based information for roleplaying games. I started making this app because I was tired of having to sift through notes to find information on a specific town or dungeon I had encountered at an earlier time, either as a GM, or a player.
+This app is intended to help with storing location based information for roleplaying games.  Below you can learn about the various features.  If something is missing or unclear, please make an [issue](https://github.com/mcguinnessdr/DnDMap/issues) for it
 
 ### [Maps](https://github.com/mcguinnessdr/DnDMap/wiki/Maps)
 
