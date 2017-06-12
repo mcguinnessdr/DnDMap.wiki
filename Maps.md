@@ -12,7 +12,7 @@ Here you can enter a general description for the map.
 
 ### Settings
 
-Here you can enter a URL that links to the map image (make sure the URL ends with the image extension e.g. jpg, png, gif), as well as setting the scale for the map (see [Measure]() for how to set the scale properly).
+Here you can enter a URL that links to the map image (make sure the URL ends with the image extension e.g. jpg, png, gif), as well as setting the scale for the map (see [Measure](https://github.com/mcguinnessdr/DnDMap/wiki/Measure) for how to set the scale properly).
 
 ### Sharing
 
